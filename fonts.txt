@@ -1,0 +1,40 @@
+HELLO, HOMEPAGE — FONT MENU
+============================
+
+Pick a pair. Copy its <link> line, paste it into index.html's <head>,
+ABOVE the style.css line. Then use the two names in style.css:
+the first font is for h1, h2, h3 — the second is for body.
+
+Want something not on the menu? Browse fonts.google.com and build
+your own link there. This menu is the fast path, not the only path.
+
+
+1. ELEGANT — Fraunces + Inter  (the example site's pair)
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@800&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  headings:  font-family: "Fraunces", Georgia, serif;
+  body:      font-family: "Inter", Arial, sans-serif;
+
+2. CLASSIC — Playfair Display + Source Sans 3  (newspaper feel)
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800&family=Source+Sans+3:wght@400;700&display=swap" rel="stylesheet">
+  headings:  font-family: "Playfair Display", Georgia, serif;
+  body:      font-family: "Source Sans 3", Arial, sans-serif;
+
+3. LOUD — Bebas Neue + Open Sans  (poster / sports feel)
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+  headings:  font-family: "Bebas Neue", Impact, sans-serif;
+  body:      font-family: "Open Sans", Arial, sans-serif;
+
+4. TECHY — Space Grotesk + Work Sans  (startup landing page)
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=Work+Sans:wght@400;700&display=swap" rel="stylesheet">
+  headings:  font-family: "Space Grotesk", Arial, sans-serif;
+  body:      font-family: "Work Sans", Arial, sans-serif;
+
+5. WARM — Lora + Nunito Sans  (cozy blog feel)
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@700&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+  headings:  font-family: "Lora", Georgia, serif;
+  body:      font-family: "Nunito Sans", Arial, sans-serif;
+
+6. PLAYFUL — Caveat + Karla  (handwritten headings)
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+  headings:  font-family: "Caveat", cursive;
+  body:      font-family: "Karla", Arial, sans-serif;
